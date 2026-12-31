@@ -1,5 +1,8 @@
 {
   "directory": ".",
+  "toolchain": {
+    "npm": "11.21.0"
+  },
   "validationScript": "test",
   "defaults": {
     "repository": "hydra-ecosystem/github-actions",
