@@ -92,8 +92,8 @@ This repository was extracted from `lab/airport-time-space/` in
 
 ## Dependency maintenance
 
-Use Node 24 and npm 11.9.0, matching the project declarations. Install the
-pinned npm version with `npm install --global npm@11.9.0`, then use `npm ci`.
+Use Node 24 and npm 11.21.0, matching the project declarations. Install the
+pinned npm version with `npm install --global npm@11.21.0`, then use `npm ci`.
 
 The [Node maintenance workflows](https://github.com/hydra-ecosystem/github-actions/blob/main/docs/node-maintenance.md)
 check security every Monday at 02:00 UTC and propose routine upgrades quarterly,
