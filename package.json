@@ -9,5 +9,5 @@
     "benchmark": "node scripts/benchmark-sphere.mjs",
     "benchmark:plane": "node scripts/benchmark-plane.mjs"
   },
-  "packageManager": "npm@11.9.0"
+  "packageManager": "npm@11.21.0"
 }
